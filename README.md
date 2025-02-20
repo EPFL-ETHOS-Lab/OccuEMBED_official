@@ -23,7 +23,7 @@ Examples of training and performance benchmarking workflow provided based on the
 - LBNL_test_occuonly.ipynb, for the secnario of "seperate" where occupant-driven loads are metered separately from HVAC loads
 - LBNL_test_lumped.ipynb, for the secnario of "lumped" where only whole-building lumped metering is available
 
-Please refer to "LBNL-Bldg/total_data.csv" the format of load data. Note the columns ['P_light', 'P_mel', 'P_hvac', 'E_total','E_base','R_occu'] are ground-truth system-level loads and occupancy ratios for evaluation, not required for training and deployment.
+Please refer to "data/LBNL-Bldg/total_data.csv" the format of load data. Note the columns ['P_light', 'P_mel', 'P_hvac', 'E_total','E_base','R_occu'] are ground-truth system-level loads and occupancy ratios for evaluation, not required for training and deployment.
 Please refer to "source_scchedules/ashrae_office_schedule.csv" for the format of reference schedules.
 
 
