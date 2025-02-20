@@ -1,12 +1,10 @@
 # OccuEMBED: Occupancy Extraction Merged with Building Energy Disaggregation for Occupant-Responsive Operation at Scale"
-OccuEMBED is a deep-learning-based framework enables unsupervised occupancy extraction from the data-driven energy analysis.
+OccuEMBED is a deep-learning-based (differentiable) framework enables unsupervised occupancy extraction from the data-driven energy analysis.
 ## Features
 
 - Stochastic occupancy generation based on reference schedules
 - Separate modeling of plug loads, lighting, and HVAC systems, allowimg for load disagggregation from whole-building lumped load metering
-- Support for both occupancy-only and full HVAC modeling
-- Stochastic occupancy generation for robust training
-- Built-in visualization tools for model analysis
+- Adopting "Komogrov-Arnold Network" (KAN) for differentiable Energy Signature modeling to disaggregate HVAC loads
 
 ## Key dependencies
 
