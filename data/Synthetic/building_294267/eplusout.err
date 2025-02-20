@@ -1,0 +1,604 @@
+Program Version,EnergyPlus, Version 9.6.0-f420c06a69, YMD=2025.01.09 14:03,
+   ************* Beginning Zone Sizing Calculations
+   ** Warning ** Weather file location will be used rather than entered (IDF) Location object.
+   **   ~~~   ** ..Location object=PORTLAND HILLSBORO_OR_USA
+   **   ~~~   ** ..Weather File Location=San Francisco Intl Ap CA USA TMY3 WMO#=724940
+   **   ~~~   ** ..due to location differences, Latitude difference=[7.91] degrees, Longitude difference=[0.55] degrees.
+   **   ~~~   ** ..Time Zone difference=[0.0] hour(s), Elevation difference=[96.77] percent, [60.00] meters.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH DEFAULT", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH DEFAULT 2", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH DEFAULT 3", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SATURDAY", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SATURDAY 2", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SATURDAY 3", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SUMMER DESIGN DAY", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SUMMER DESIGN DAY 2", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SUMMER DESIGN DAY 3", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SUNDAY", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SUNDAY 2", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH SUNDAY 3", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH WINTER DESIGN DAY", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH WINTER DESIGN DAY 2", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="2 SPACE(S) OCC SCH WINTER DESIGN DAY 3", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_EQUIP_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 00:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 01:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 02:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 03:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 04:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 05:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 07:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 09:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 10:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 11:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 12:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 13:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 14:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:14
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:24
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:34
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:44
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 15:54
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:04
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 18:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 19:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 20:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 21:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 22:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:05
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:25
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 23:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=OFFICE BLDG_LIGHT_ENDUSEDATA DEFAULT 1
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="SCHEDULE DAY 1", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Day:Interval="SCHEDULE DAY 4", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC OCC SCH DEFAULT
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC OCC SCH DEFAULT
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:39
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC OCC SCH SATURDAY
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:29
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC OCC SCH SATURDAY
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 06:35
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC OCC SCH DEFAULT
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 17:55
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC OCC SCH DEFAULT
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 08:39
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC OCC SCH SATURDAY
+   ** Warning ** ProcessScheduleInput: DecodeHHMMField, Invalid "until" field value is not a multiple of the minutes for each timestep: 16:29
+   **   ~~~   ** Other errors may result. Occurred in Day Schedule=ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC OCC SCH SATURDAY
+   ** Warning ** ProcessScheduleInput: Schedule:Year="ELEVATOR SCHEDULE", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Year="ELEVATOR SCHEDULE 2", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Year="ELEVATOR SCHEDULE 3", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: For Schedule:File="OCCUPANCY_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND", Schedule Type Limits Name="FRACTION" not found -- will not be validated
+   ** Warning ** ProcessScheduleInput: For Schedule:File="LIGHTING_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND", Schedule Type Limits Name="FRACTION" not found -- will not be validated
+   ** Warning ** ProcessScheduleInput: For Schedule:File="EQUIPMENT_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND", Schedule Type Limits Name="FRACTION" not found -- will not be validated
+   ** Warning ** ProcessScheduleInput: For Schedule:File="OCCUPANCY_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP", Schedule Type Limits Name="FRACTION" not found -- will not be validated
+   ** Warning ** ProcessScheduleInput: For Schedule:File="LIGHTING_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP", Schedule Type Limits Name="FRACTION" not found -- will not be validated
+   ** Warning ** ProcessScheduleInput: For Schedule:File="EQUIPMENT_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP", Schedule Type Limits Name="FRACTION" not found -- will not be validated
+   ** Warning ** ProcessScheduleInput: Schedule:Constant="ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC_CONSTANT_NIGHT_FAN_SCHEDULE", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Constant="ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC_CONSTANT_NIGHT_FAN_SCHEDULE", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** ProcessScheduleInput: Schedule:Constant="ALWAYS ON CONTINUOUS", Blank Schedule Type Limits Name input -- will not be validated.
+   ** Warning ** GetHTSurfaceData: Surfaces with interface to Ground found but no "Ground Temperatures" were input.
+   **   ~~~   ** Found first in surface=SURFACE 1
+   **   ~~~   ** Defaults, constant throughout the year of (18.0) will be used.
+   ** Warning ** CheckUsedConstructions: There are 10 nominally unused constructions in input.
+   **   ~~~   ** For explicit details on each unused construction, use Output:Diagnostics,DisplayExtraWarnings;
+   ** Warning ** GetInternalHeatGains: People="OFFICE WHOLEBUILDING - SM OFFICE PEOPLE_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND" has comfort related schedules but no thermal comfort model selected.
+   **   ~~~   ** If schedules are specified for air velocity, clothing insulation, and/or work efficiency but no thermal comfort
+   **   ~~~   ** thermal comfort model is selected, the schedules will be listed as unused schedules in the .err file.
+   **   ~~~   ** To avoid these errors, select a valid thermal comfort model or eliminate these schedules in the PEOPLE input.
+   ** Warning ** GetInternalHeatGains: People="OFFICE WHOLEBUILDING - SM OFFICE PEOPLE_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP" has comfort related schedules but no thermal comfort model selected.
+   **   ~~~   ** If schedules are specified for air velocity, clothing insulation, and/or work efficiency but no thermal comfort
+   **   ~~~   ** thermal comfort model is selected, the schedules will be listed as unused schedules in the .err file.
+   **   ~~~   ** To avoid these errors, select a valid thermal comfort model or eliminate these schedules in the PEOPLE input.
+   ************* Beginning System Sizing Calculations
+   ** Warning ** GetDXCoils: Coil:Cooling:DX:SingleSpeed="ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC 1SPD DX AC CLG COIL 53KBTU/HR 9.7SEER 37KBTU/HR 9.7SEER", invalid
+   **   ~~~   ** ...Part Load Fraction Correlation Curve Name = COILCLGDXEIRRATIO_FQFRAC has out of range value.
+   **   ~~~   ** ...Curve maximum must be <= 1.0, curve max at PLR = 0.99 is 1.018
+   **   ~~~   ** ...Setting curve maximum to 1.0 and simulation continues.
+   ** Warning ** AirLoopHVAC:UnitarySystem = ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC UNITARY AC
+   **   ~~~   ** Method used to determine the cooling supply air flow rate is not specified when cooling coil is present.
+   ** Warning ** AirLoopHVAC:UnitarySystem = ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC UNITARY AC
+   **   ~~~   ** Method used to determine the heating supply air flow rate is not specified when heating coil is present.
+   ** Warning ** AirLoopHVAC:UnitarySystem = ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC UNITARY AC
+   **   ~~~   ** Method used to determine the cooling supply air flow rate is not specified when cooling coil is present.
+   ** Warning ** AirLoopHVAC:UnitarySystem = ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC UNITARY AC
+   **   ~~~   ** Method used to determine the heating supply air flow rate is not specified when heating coil is present.
+   ************* Beginning Plant Sizing Calculations
+   ** Warning ** GetOAControllerInputs: Controller:MechanicalVentilation="CONTROLLER MECHANICAL VENTILATION 1
+   **   ~~~   ** Cannot locate a matching DesignSpecification:ZoneAirDistribution object for Zone="ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND".
+   **   ~~~   ** Using default zone air distribution effectiveness of 1.0 for heating and cooling.
+   ** Warning ** GetOAControllerInputs: Controller:MechanicalVentilation="CONTROLLER MECHANICAL VENTILATION 2
+   **   ~~~   ** Cannot locate a matching DesignSpecification:ZoneAirDistribution object for Zone="ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP".
+   **   ~~~   ** Using default zone air distribution effectiveness of 1.0 for heating and cooling.
+   ** Warning ** The Standard Ratings is calculated for Coil:Cooling:DX:SingleSpeed = ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND PSZ-AC 1SPD DX AC CLG COIL 53KBTU/HR 9.7SEER 37KBTU/HR 9.7SEER but not at the AHRI test condition due to curve out of bound.
+   **   ~~~   **  Review the Standard Ratings calculations in the Engineering Reference for this coil type. Also, use Output:Diagnostics, DisplayExtraWarnings for further guidance.
+   ** Warning ** The Standard Ratings is calculated for Coil:Cooling:DX:SingleSpeed = ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY TOP PSZ-AC 1SPD DX AC CLG COIL 112KBTU/HR 8.9EER 87KBTU/HR 10.1EER but not at the AHRI test condition due to curve out of bound.
+   **   ~~~   **  Review the Standard Ratings calculations in the Engineering Reference for this coil type. Also, use Output:Diagnostics, DisplayExtraWarnings for further guidance.
+   ** Warning ** Missing temperature setpoint for LeavingSetpointModulated mode Boiler named BOILER 71KBTU/HR 0.8 AFUE 75KBTU/HR 0.8 AFUE
+   **   ~~~   **   A temperature setpoint is needed at the outlet node of a boiler in variable flow mode, use a SetpointManager
+   **   ~~~   **   The overall loop setpoint will be assumed for Boiler. The simulation continues ... 
+   ************* Testing Individual Branch Integrity
+   ************* All Branches passed integrity testing
+   ************* Testing Individual Supply Air Path Integrity
+   ************* All Supply Air Paths passed integrity testing
+   ************* Testing Individual Return Air Path Integrity
+   ************* All Return Air Paths passed integrity testing
+   ************* No node connection errors were found.
+   ************* Beginning Simulation
+   ** Warning ** CalcEquipmentFlowRates: Target water temperature is greater than the hot water temperature
+   **   ~~~   **  During Warmup, Environment=RUN PERIOD 1, at Simulation time=01/01 06:15 - 06:30
+   **   ~~~   ** ...target water temperature       = 60.000 C
+   **   ~~~   ** ...hot water temperature       = 21.111 C
+   **   ~~~   ** ...Note: target water temperature should be less than or equal to the hot water temperature
+   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.
+   ** Warning ** GetCurrentScheduleValue: Schedule="OCCUPANCY_SCH_ZONE OFFICE WHOLEBUILDING - SM OFFICE  - STORY GROUND" is a Schedule:File
+   **   ~~~   ** ...Use of Schedule:File when DaylightSavingTime is in effect is not recommended.
+   **   ~~~   ** ...1) Remove RunperiodControl:DaylightSavingTime object or remove DST period from Weather File.
+   **   ~~~   ** ...2) Configure other schedules and Schedule:File to account for occupant behavior during DST.
+   **   ~~~   ** ...   If you have already done this, you can ignore this message.
+   **   ~~~   ** ...When active, DaylightSavingTime will shift all scheduled items by one hour, retaining the same day type as the original.
+   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= "U.S. AVG  COMMERCIAL-ELECTRICITY" has no energy cost. 
+   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.
+   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= "U.S. AVG  COMMERCIAL-DISTILLATE OIL" has no energy cost. 
+   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.
+   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= "U.S. AVG  COMMERCIAL-RESIDUAL OIL" has no energy cost. 
+   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.
+   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= "U.S. AVG  COMMERCIAL-NATURAL GAS" has no energy cost. 
+   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.
+   ** Warning ** The resource referenced by LifeCycleCost:UsePriceEscalation= "U.S. AVG  COMMERCIAL-COAL" has no energy cost. 
+   **   ~~~   ** ... It is likely that the wrong resource is used. The resource should match the meter used in Utility:Tariff.
+   ************* Simulation Error Summary *************
+   ************* There are 17 unused schedules in input.
+   ************* There are 30 unused week schedules in input.
+   ************* There are 77 unused day schedules in input.
+   ************* Use Output:Diagnostics,DisplayUnusedSchedules; to see them.
+   *************
+   ************* ===== Recurring Error Summary =====
+   ************* The following recurring error messages occurred.
+   *************
+   *************  ** Warning ** OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.07GPM AT 140F" - Target water temperature should be less than or equal to the hot water temperature error continues...
+   *************  **   ~~~   **   This error occurred 164079 total times;
+   *************  **   ~~~   **   during Warmup 2447 times;
+   *************  **   ~~~   **   during Sizing 0 times.
+   *************  **   ~~~   **   Max=33.776088  Min=11.059415
+   *************
+   *************
+   ************* ===== Final Error Summary =====
+   ************* The following error categories occurred.  Consider correcting or noting.
+   ************* Nominally Unused Constructions
+   ************* ..The nominally unused constructions warning is provided to alert you to potential conditions that can cause
+   ************* ..extra time during simulation. Each construction is calculated by the algorithm indicated in the HeatBalanceAlgorithm
+   ************* ..object. You may remove the constructions indicated (when you use the DisplayExtraWarnings option).
+   *************
+   ************* EnergyPlus Warmup Error Summary. During Warmup: 1 Warning; 0 Severe Errors.
+   ************* EnergyPlus Sizing Error Summary. During Sizing: 275 Warning; 0 Severe Errors.
+   ************* EnergyPlus Completed Successfully-- 164366 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  5.94sec

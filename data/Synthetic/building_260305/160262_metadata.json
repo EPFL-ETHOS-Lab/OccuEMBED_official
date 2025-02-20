@@ -1,0 +1,260 @@
+{
+  "Location": {
+    "Climate zone": "3B",
+    "County": "CA, Orange County"
+  },
+  "Geometry": {
+    "Building type": "SmallOffice",
+    "Stories": 1.0,
+    "Space types": [
+      "Hall",
+      "OfficeSmall"
+    ],
+    "Total thermal zones count": 12,
+    "Total floor area": "1626.0m\u00b2",
+    "Conditioned percentage of floor area": "100.0%",
+    "Office thermal zone count": "6/12",
+    "Office percentage of total floor area": "69.0%"
+  },
+  "Vintage": {
+    "Construction": "Pre-1975",
+    "Roof last replacement": "Pre-1975",
+    "Walls last replacement": "Pre-1975",
+    "Windows last replacement": "Pre-1975",
+    "Interior lighting last replacement": "2017",
+    "Exterior lighting last replacement": "2015",
+    "Interior equipment last replacement": "1996",
+    "HVAC last replacement": "2015",
+    "Service water heating last replacement": "2007"
+  },
+  "HVAC": {
+    "System type": "PSZ-AC with gas coil",
+    "Heating fuel": "NaturalGas",
+    "Service hot water fuel": "NaturalGas",
+    "Average cooling COP": 5.2,
+    "Average gas coil efficiency": "80.0%"
+  },
+  "Occupancy": {
+    "Maximum occupancy": "90.0 people",
+    "Office occupants percentage of maximum occupancy": "59.0%"
+  },
+  "Schedules": {
+    "OfS OfficeSmall - ComStock DEER Pre-1975": {
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted"
+    },
+    "OfS Hall - ComStock DEER Pre-1975": {
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted"
+    }
+  },
+  "Spaces": [
+    {
+      "name": "OfS Hall C end_b - Story Ground",
+      "floor_area": 20.903183999999868,
+      "volume": 76.45548579839952,
+      "space_type": "OfS Hall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS Hall C end_b - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.07211820036172867,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 6.458346366882324,
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 2.2604212760925293,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "lobby"
+    },
+    {
+      "name": "OfS Hall A end_b - Story Ground",
+      "floor_area": 20.903183999999897,
+      "volume": 76.45548579839962,
+      "space_type": "OfS Hall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS Hall A end_b - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.07211820036172867,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 6.458346366882324,
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 2.2604212760925293,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "lobby"
+    },
+    {
+      "name": "OfS Hall B end_b - Story Ground",
+      "floor_area": 88.54788670115788,
+      "volume": 323.87275039815506,
+      "space_type": "OfS Hall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS Hall B end_b - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.07211820036172867,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 6.458346366882324,
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 2.2604212760925293,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "lobby"
+    },
+    {
+      "name": "OfS Hall B  - Story Ground",
+      "floor_area": 258.33981281230734,
+      "volume": 944.9036993422953,
+      "space_type": "OfS Hall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS Hall B  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.07211820036172867,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 6.458346366882324,
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 2.2604212760925293,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "lobby"
+    },
+    {
+      "name": "OfS OfficeSmall B end_a - Story Ground",
+      "floor_area": 88.54788670115794,
+      "volume": 323.87275039815523,
+      "space_type": "OfS OfficeSmall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS OfficeSmall B end_a - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.04736120626330376,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 13.993083953857422,
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 16.95315933227539,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "OfS Hall C  - Story Ground",
+      "floor_area": 60.98535880326741,
+      "volume": 223.06004835883087,
+      "space_type": "OfS Hall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS Hall C  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.07211820036172867,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 6.458346366882324,
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 2.2604212760925293,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "lobby"
+    },
+    {
+      "name": "OfS OfficeSmall C  - Story Ground",
+      "floor_area": 157.9167825990474,
+      "volume": 577.5964240342757,
+      "space_type": "OfS OfficeSmall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS OfficeSmall C  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.04736120626330376,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 13.993083953857422,
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 16.95315933227539,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "OfS OfficeSmall B  - Story Ground",
+      "floor_area": 668.9505949807415,
+      "volume": 2446.75369620156,
+      "space_type": "OfS OfficeSmall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS OfficeSmall B  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.04736120626330376,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 13.993083953857422,
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 16.95315933227539,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "OfS OfficeSmall A  - Story Ground",
+      "floor_area": 157.9167825990476,
+      "volume": 577.5964240342764,
+      "space_type": "OfS OfficeSmall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS OfficeSmall A  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.04736120626330376,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 13.993083953857422,
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 16.95315933227539,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "OfS OfficeSmall C end_a - Story Ground",
+      "floor_area": 20.903183999999882,
+      "volume": 76.45548579839956,
+      "space_type": "OfS OfficeSmall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS OfficeSmall C end_a - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.04736120626330376,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 13.993083953857422,
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 16.95315933227539,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "OfS Hall A  - Story Ground",
+      "floor_area": 60.98535880326749,
+      "volume": 223.06004835883115,
+      "space_type": "OfS Hall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS Hall A  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.07211820036172867,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 6.458346366882324,
+      "lighting_schedule": "D17_OfS_Hall_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 2.2604212760925293,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "lobby"
+    },
+    {
+      "name": "OfS OfficeSmall A end_a - Story Ground",
+      "floor_area": 20.90318399999991,
+      "volume": 76.45548579839968,
+      "space_type": "OfS OfficeSmall - ComStock DEER Pre-1975",
+      "thermal_zone": "Zone OfS OfficeSmall A end_a - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.04736120626330376,
+      "people_count": null,
+      "occupancy_schedule": "D_OfS_All_Occup_Yr",
+      "lighting_power_per_area": 13.993083953857422,
+      "lighting_schedule": "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "equipment_power_per_area": 16.95315933227539,
+      "equipment_schedule": "D_OfS_All_Misc_Yr BPR Adjusted",
+      "space_category": "office"
+    }
+  ],
+  "occupant-driven_systems": {
+    "installed_capacity": {
+      "total_lighting_capacity_kW": 18.9,
+      "total_equipment_capacity_kW": 20.06
+    },
+    "lighting_schedules": [
+      "D17_OfS_OffSm_LF_Yr BPR Adjusted",
+      "D17_OfS_Hall_LF_Yr BPR Adjusted"
+    ],
+    "equipment_schedules": [
+      "D_OfS_All_Misc_Yr BPR Adjusted"
+    ]
+  }
+}

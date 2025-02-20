@@ -1,0 +1,1690 @@
+
+ Meters for 21,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 143,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 181,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 219,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 257,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 295,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 333,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 371,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 409,OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorLights:Electricity [J]
+  OnMeter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=InteriorLights:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorLights:Electricity [J]
+  OnMeter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=General:InteriorLights:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 447,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 521,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 547,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 573,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 599,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 625,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 651,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 677,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 703,OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Building [J]
+  OnMeter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=Electricity:SpaceType:GENERAL [J]
+  OnMeter=InteriorEquipment:Electricity [J]
+  OnMeter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+  OnMeter=General:InteriorEquipment:Electricity [J]
+  OnMeter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J]
+
+ Meters for 728,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+
+ Meters for 813,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J]
+
+ Meters for 863,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+
+ Meters for 900,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J]
+
+ Meters for 926,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+
+ Meters for 963,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J]
+
+ Meters for 989,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+
+ Meters for 1026,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J]
+
+ Meters for 1052,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+
+ Meters for 1089,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J]
+
+ Meters for 1115,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+
+ Meters for 1152,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J]
+
+ Meters for 1178,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+
+ Meters for 1215,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J]
+
+ Meters for 1241,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+
+ Meters for 1278,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J]
+
+ Meters for 1304,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=Heating:EnergyTransfer [J]
+  OnMeter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=General:Heating:EnergyTransfer [J]
+  OnMeter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+
+ Meters for 1341,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Building [J]
+  OnMeter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=Cooling:EnergyTransfer [J]
+  OnMeter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+  OnMeter=General:Cooling:EnergyTransfer [J]
+  OnMeter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J]
+
+ Meters for 1367,OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 WUC 0.16GPM AT 140F:Water Use Connections Plant Hot Water Energy [J]
+  OnMeter=PlantLoopHeatingDemand:Facility [J]
+  OnMeter=PlantLoopHeatingDemand:Plant [J]
+  OnMeter=WaterSystems:PlantLoopHeatingDemand [J]
+  OnMeter=General:WaterSystems:PlantLoopHeatingDemand [J]
+
+ Meters for 1416,Whole Building:Facility Total Purchased Electricity Energy [J]
+  OnMeter=ElectricityPurchased:Facility [J]
+  OnMeter=ElectricityPurchased:Plant [J]
+  OnMeter=Cogeneration:ElectricityPurchased [J]
+  OnMeter=General:Cogeneration:ElectricityPurchased [J]
+
+ Meters for 1465,Whole Building:Facility Total Surplus Electricity Energy [J]
+  OnMeter=ElectricitySurplusSold:Facility [J]
+  OnMeter=ElectricitySurplusSold:Plant [J]
+  OnMeter=Cogeneration:ElectricitySurplusSold [J]
+  OnMeter=General:Cogeneration:ElectricitySurplusSold [J]
+
+ Meters for 1514,Whole Building:Facility Net Purchased Electricity Energy [J]
+  OnMeter=ElectricityNet:Facility [J]
+  OnMeter=ElectricityNet:Plant [J]
+  OnMeter=Cogeneration:ElectricityNet [J]
+  OnMeter=General:Cogeneration:ElectricityNet [J]
+
+ Meters for 1564,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1602,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1604,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1606,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1608,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1610,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1612,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1614,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1616,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC FAN:Fan Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Fans:Electricity [J]
+  OnMeter=General:Fans:Electricity [J]
+
+ Meters for 1617,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1642,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1667,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1668,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1669,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1670,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1671,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1672,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1673,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1674,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1675,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1676,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1677,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1678,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1679,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1680,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1681,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=HeatingCoils:EnergyTransfer [J]
+
+ Meters for 1682,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Heating:Electricity [J]
+  OnMeter=General:Heating:Electricity [J]
+
+ Meters for 1683,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1696,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1721,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1722,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1723,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1724,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1725,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1726,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1727,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1728,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1729,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1730,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1731,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1732,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1733,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1734,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1735,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:HVAC [J]
+  OnMeter=CoolingCoils:EnergyTransfer [J]
+
+ Meters for 1736,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1737,BUILDING FACADES:Exterior Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=ExteriorLights:Electricity [J]
+  OnMeter=Building Facades:ExteriorLights:Electricity [J]
+
+ Meters for 1762,MAIN ENTRIES:Exterior Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=ExteriorLights:Electricity [J]
+  OnMeter=Main Entries:ExteriorLights:Electricity [J]
+
+ Meters for 1775,OTHER DOORS:Exterior Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=ExteriorLights:Electricity [J]
+  OnMeter=Other Doors:ExteriorLights:Electricity [J]
+
+ Meters for 1788,PARKING AREAS AND DRIVES:Exterior Lights Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=ExteriorLights:Electricity [J]
+  OnMeter=Parking Areas and Drives:ExteriorLights:Electricity [J]
+
+ Meters for 1801,ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1802,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1803,ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1804,ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1805,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1806,ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1807,ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1808,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1809,ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:HVAC [J]
+  OnMeter=Cooling:Electricity [J]
+  OnMeter=General:Cooling:Electricity [J]
+
+ Meters for 1810,OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Total Volume [m3]
+  OnMeter=Water:Facility [m3]
+  OnMeter=Water:Plant [m3]
+  OnMeter=WaterSystems:Water [m3]
+  OnMeter=General:WaterSystems:Water [m3]
+
+ Meters for 1859,OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Mains Water Volume [m3]
+  OnMeter=MainsWater:Facility [m3]
+  OnMeter=MainsWater:Plant [m3]
+  OnMeter=WaterSystems:MainsWater [m3]
+  OnMeter=General:WaterSystems:MainsWater [m3]
+
+ Meters for 1908,OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Heating Energy [J]
+  OnMeter=EnergyTransfer:Facility [J]
+  OnMeter=EnergyTransfer:Plant [J]
+  OnMeter=WaterSystems:EnergyTransfer [J]
+  OnMeter=General:WaterSystems:EnergyTransfer [J]
+
+ Meters for 1945,40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Source Side Heat Transfer Energy [J]
+  OnMeter=PlantLoopHeatingDemand:Facility [J]
+  OnMeter=PlantLoopHeatingDemand:Plant [J]
+  OnMeter=WaterSystems:PlantLoopHeatingDemand [J]
+  OnMeter=General:WaterSystems:PlantLoopHeatingDemand [J]
+
+ Meters for 1946,40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Plant [J]
+  OnMeter=WaterSystems:Electricity [J]
+  OnMeter=General:WaterSystems:Electricity [J]
+
+ Meters for 1983,40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Off Cycle Parasitic Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Plant [J]
+  OnMeter=WaterSystems:Electricity [J]
+  OnMeter=General:WaterSystems:Electricity [J]
+
+ Meters for 1984,40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater On Cycle Parasitic Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Plant [J]
+  OnMeter=WaterSystems:Electricity [J]
+  OnMeter=General:WaterSystems:Electricity [J]
+
+ Meters for 1985,40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Water Volume [m3]
+  OnMeter=Water:Facility [m3]
+  OnMeter=Water:Plant [m3]
+  OnMeter=WaterSystems:Water [m3]
+  OnMeter=General:WaterSystems:Water [m3]
+
+ Meters for 1986,40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Mains Water Volume [m3]
+  OnMeter=MainsWater:Facility [m3]
+  OnMeter=MainsWater:Plant [m3]
+  OnMeter=WaterSystems:MainsWater [m3]
+  OnMeter=General:WaterSystems:MainsWater [m3]
+
+ Meters for 1987,OFFICE SHARED SERVICE WATER LOOP CIRCULATOR PUMP:Pump Electricity Energy [J]
+  OnMeter=Electricity:Facility [J]
+  OnMeter=Electricity:Plant [J]
+  OnMeter=Pumps:Electricity [J]
+  OnMeter=General:Pumps:Electricity [J]
+
+ Meters for 2013,Site:Environmental Impact Total N2O Emissions Carbon Equivalent Mass [kg]
+  OnMeter=Carbon Equivalent:Facility [kg]
+  OnMeter=CarbonEquivalentEmissions:Carbon Equivalent [kg]
+
+ Meters for 2038,Site:Environmental Impact Total CH4 Emissions Carbon Equivalent Mass [kg]
+  OnMeter=Carbon Equivalent:Facility [kg]
+  OnMeter=CarbonEquivalentEmissions:Carbon Equivalent [kg]
+
+ Meters for 2039,Site:Environmental Impact Total CO2 Emissions Carbon Equivalent Mass [kg]
+  OnMeter=Carbon Equivalent:Facility [kg]
+  OnMeter=CarbonEquivalentEmissions:Carbon Equivalent [kg]
+
+ For Meter=Electricity:Facility [J], ResourceType=Electricity, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  BUILDING FACADES:Exterior Lights Electricity Energy
+  MAIN ENTRIES:Exterior Lights Electricity Energy
+  OTHER DOORS:Exterior Lights Electricity Energy
+  PARKING AREAS AND DRIVES:Exterior Lights Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Off Cycle Parasitic Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater On Cycle Parasitic Electricity Energy
+  OFFICE SHARED SERVICE WATER LOOP CIRCULATOR PUMP:Pump Electricity Energy
+
+ For Meter=Electricity:Building [J], ResourceType=Electricity, Group=Building, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=Electricity:SpaceType:GENERAL [J], ResourceType=Electricity, Group=SpaceType, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity [J], ResourceType=Electricity, EndUse=InteriorLights, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+
+ For Meter=InteriorLights:Electricity:SpaceType:GENERAL [J], ResourceType=Electricity, EndUse=InteriorLights, Group=SpaceType, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity [J], ResourceType=Electricity, EndUse=InteriorLights, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:SpaceType:GENERAL [J], ResourceType=Electricity, EndUse=InteriorLights, Group=SpaceType, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Lights Electricity Energy
+
+ For Meter=Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=Electricity, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=General:InteriorLights:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorLights, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE LIGHTS_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Lights Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity [J], ResourceType=Electricity, EndUse=InteriorEquipment, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:SpaceType:GENERAL [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=SpaceType, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity [J], ResourceType=Electricity, EndUse=InteriorEquipment, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:SpaceType:GENERAL [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=SpaceType, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=General:InteriorEquipment:Electricity:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=Electricity, EndUse=InteriorEquipment, Group=Zone, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE ELEC EQUIP_ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Electric Equipment Electricity Energy
+
+ For Meter=EnergyTransfer:Facility [J], ResourceType=EnergyTransfer, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Heating Energy
+
+ For Meter=EnergyTransfer:Building [J], ResourceType=EnergyTransfer, Group=Building, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=Heating, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=Heating, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=Cooling, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=Cooling, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=EnergyTransfer, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=General:Heating:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Heating, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Heating Energy
+
+ For Meter=Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=General:Cooling:EnergyTransfer:Zone:ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND [J], ResourceType=EnergyTransfer, EndUse=Cooling, Group=Zone, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND:Zone Air System Sensible Cooling Energy
+
+ For Meter=PlantLoopHeatingDemand:Facility [J], ResourceType=PlantLoopHeatingDemand, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 WUC 0.16GPM AT 140F:Water Use Connections Plant Hot Water Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Source Side Heat Transfer Energy
+
+ For Meter=PlantLoopHeatingDemand:Plant [J], ResourceType=PlantLoopHeatingDemand, Group=Plant, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 WUC 0.16GPM AT 140F:Water Use Connections Plant Hot Water Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Source Side Heat Transfer Energy
+
+ For Meter=WaterSystems:PlantLoopHeatingDemand [J], ResourceType=PlantLoopHeatingDemand, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 WUC 0.16GPM AT 140F:Water Use Connections Plant Hot Water Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Source Side Heat Transfer Energy
+
+ For Meter=General:WaterSystems:PlantLoopHeatingDemand [J], ResourceType=PlantLoopHeatingDemand, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 WUC 0.16GPM AT 140F:Water Use Connections Plant Hot Water Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Source Side Heat Transfer Energy
+
+ For Meter=ElectricityPurchased:Facility [J], ResourceType=ElectricityPurchased, contents are:
+  Whole Building:Facility Total Purchased Electricity Energy
+
+ For Meter=ElectricityPurchased:Plant [J], ResourceType=ElectricityPurchased, Group=Plant, contents are:
+  Whole Building:Facility Total Purchased Electricity Energy
+
+ For Meter=Cogeneration:ElectricityPurchased [J], ResourceType=ElectricityPurchased, EndUse=Cogeneration, contents are:
+  Whole Building:Facility Total Purchased Electricity Energy
+
+ For Meter=General:Cogeneration:ElectricityPurchased [J], ResourceType=ElectricityPurchased, EndUse=Cogeneration, contents are:
+  Whole Building:Facility Total Purchased Electricity Energy
+
+ For Meter=ElectricitySurplusSold:Facility [J], ResourceType=ElectricitySurplusSold, contents are:
+  Whole Building:Facility Total Surplus Electricity Energy
+
+ For Meter=ElectricitySurplusSold:Plant [J], ResourceType=ElectricitySurplusSold, Group=Plant, contents are:
+  Whole Building:Facility Total Surplus Electricity Energy
+
+ For Meter=Cogeneration:ElectricitySurplusSold [J], ResourceType=ElectricitySurplusSold, EndUse=Cogeneration, contents are:
+  Whole Building:Facility Total Surplus Electricity Energy
+
+ For Meter=General:Cogeneration:ElectricitySurplusSold [J], ResourceType=ElectricitySurplusSold, EndUse=Cogeneration, contents are:
+  Whole Building:Facility Total Surplus Electricity Energy
+
+ For Meter=ElectricityNet:Facility [J], ResourceType=ElectricityNet, contents are:
+  Whole Building:Facility Net Purchased Electricity Energy
+
+ For Meter=ElectricityNet:Plant [J], ResourceType=ElectricityNet, Group=Plant, contents are:
+  Whole Building:Facility Net Purchased Electricity Energy
+
+ For Meter=Cogeneration:ElectricityNet [J], ResourceType=ElectricityNet, EndUse=Cogeneration, contents are:
+  Whole Building:Facility Net Purchased Electricity Energy
+
+ For Meter=General:Cogeneration:ElectricityNet [J], ResourceType=ElectricityNet, EndUse=Cogeneration, contents are:
+  Whole Building:Facility Net Purchased Electricity Energy
+
+ For Meter=Electricity:HVAC [J], ResourceType=Electricity, Group=HVAC, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+
+ For Meter=Fans:Electricity [J], ResourceType=Electricity, EndUse=Fans, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+
+ For Meter=General:Fans:Electricity [J], ResourceType=Electricity, EndUse=Fans, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC FAN:Fan Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC FAN:Fan Electricity Energy
+
+ For Meter=EnergyTransfer:HVAC [J], ResourceType=EnergyTransfer, Group=HVAC, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+
+ For Meter=HeatingCoils:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=HeatingCoils, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Heating Energy
+
+ For Meter=Heating:Electricity [J], ResourceType=Electricity, EndUse=Heating, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+
+ For Meter=General:Heating:Electricity [J], ResourceType=Electricity, EndUse=Heating, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC NO HEAT:Heating Coil Electricity Energy
+
+ For Meter=CoolingCoils:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=CoolingCoils, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Total Cooling Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Total Cooling Energy
+
+ For Meter=Cooling:Electricity [J], ResourceType=Electricity, EndUse=Cooling, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+
+ For Meter=General:Cooling:Electricity [J], ResourceType=Electricity, EndUse=Cooling, contents are:
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A  - STORY GROUND PTAC 1SPD DX AC CLG COIL 100KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE A END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 20KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B  - STORY GROUND PTAC 1SPD DX AC CLG COIL 151KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 43KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE B END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 99KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C  - STORY GROUND PTAC 1SPD DX AC CLG COIL 87KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_A - STORY GROUND PTAC 1SPD DX AC CLG COIL 14KBTU/HR 7.8EER:Cooling Coil Crankcase Heater Electricity Energy
+  ZONE OFFICE WHOLEBUILDING - SM OFFICE C END_B - STORY GROUND PTAC 1SPD DX AC CLG COIL 17KBTU/HR 7.6EER:Cooling Coil Crankcase Heater Electricity Energy
+
+ For Meter=ExteriorLights:Electricity [J], ResourceType=Electricity, EndUse=ExteriorLights, contents are:
+  BUILDING FACADES:Exterior Lights Electricity Energy
+  MAIN ENTRIES:Exterior Lights Electricity Energy
+  OTHER DOORS:Exterior Lights Electricity Energy
+  PARKING AREAS AND DRIVES:Exterior Lights Electricity Energy
+
+ For Meter=Building Facades:ExteriorLights:Electricity [J], ResourceType=Electricity, EndUse=ExteriorLights, contents are:
+  BUILDING FACADES:Exterior Lights Electricity Energy
+
+ For Meter=Main Entries:ExteriorLights:Electricity [J], ResourceType=Electricity, EndUse=ExteriorLights, contents are:
+  MAIN ENTRIES:Exterior Lights Electricity Energy
+
+ For Meter=Other Doors:ExteriorLights:Electricity [J], ResourceType=Electricity, EndUse=ExteriorLights, contents are:
+  OTHER DOORS:Exterior Lights Electricity Energy
+
+ For Meter=Parking Areas and Drives:ExteriorLights:Electricity [J], ResourceType=Electricity, EndUse=ExteriorLights, contents are:
+  PARKING AREAS AND DRIVES:Exterior Lights Electricity Energy
+
+ For Meter=Water:Facility [m3], ResourceType=Water, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Total Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Water Volume
+
+ For Meter=Water:Plant [m3], ResourceType=Water, Group=Plant, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Total Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Water Volume
+
+ For Meter=WaterSystems:Water [m3], ResourceType=Water, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Total Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Water Volume
+
+ For Meter=General:WaterSystems:Water [m3], ResourceType=Water, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Total Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Water Volume
+
+ For Meter=MainsWater:Facility [m3], ResourceType=MainsWater, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Mains Water Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Mains Water Volume
+
+ For Meter=MainsWater:Plant [m3], ResourceType=MainsWater, Group=Plant, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Mains Water Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Mains Water Volume
+
+ For Meter=WaterSystems:MainsWater [m3], ResourceType=MainsWater, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Mains Water Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Mains Water Volume
+
+ For Meter=General:WaterSystems:MainsWater [m3], ResourceType=MainsWater, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Mains Water Volume
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Mains Water Volume
+
+ For Meter=EnergyTransfer:Plant [J], ResourceType=EnergyTransfer, Group=Plant, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Heating Energy
+
+ For Meter=WaterSystems:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Heating Energy
+
+ For Meter=General:WaterSystems:EnergyTransfer [J], ResourceType=EnergyTransfer, EndUse=WaterSystems, contents are:
+  OFFICE WHOLEBUILDING - SM OFFICE - COMSTOCK DOE REF 1980-2004 SERVICE WATER USE 0.16GPM AT 140F:Water Use Equipment Heating Energy
+
+ For Meter=Electricity:Plant [J], ResourceType=Electricity, Group=Plant, contents are:
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Off Cycle Parasitic Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater On Cycle Parasitic Electricity Energy
+  OFFICE SHARED SERVICE WATER LOOP CIRCULATOR PUMP:Pump Electricity Energy
+
+ For Meter=WaterSystems:Electricity [J], ResourceType=Electricity, EndUse=WaterSystems, contents are:
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Off Cycle Parasitic Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater On Cycle Parasitic Electricity Energy
+
+ For Meter=General:WaterSystems:Electricity [J], ResourceType=Electricity, EndUse=WaterSystems, contents are:
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater Off Cycle Parasitic Electricity Energy
+  40GAL ELECTRICITY WATER HEATER - 10KBTU/HR 1.0 THERM EFF:Water Heater On Cycle Parasitic Electricity Energy
+
+ For Meter=Pumps:Electricity [J], ResourceType=Electricity, EndUse=Pumps, contents are:
+  OFFICE SHARED SERVICE WATER LOOP CIRCULATOR PUMP:Pump Electricity Energy
+
+ For Meter=General:Pumps:Electricity [J], ResourceType=Electricity, EndUse=Pumps, contents are:
+  OFFICE SHARED SERVICE WATER LOOP CIRCULATOR PUMP:Pump Electricity Energy
+
+ For Meter=Carbon Equivalent:Facility [kg], ResourceType=Carbon Equivalent, contents are:
+  Site:Environmental Impact Total N2O Emissions Carbon Equivalent Mass
+  Site:Environmental Impact Total CH4 Emissions Carbon Equivalent Mass
+  Site:Environmental Impact Total CO2 Emissions Carbon Equivalent Mass
+
+ For Meter=CarbonEquivalentEmissions:Carbon Equivalent [kg], ResourceType=Carbon Equivalent, EndUse=CarbonEquivalentEmissions, contents are:
+  Site:Environmental Impact Total N2O Emissions Carbon Equivalent Mass
+  Site:Environmental Impact Total CH4 Emissions Carbon Equivalent Mass
+  Site:Environmental Impact Total CO2 Emissions Carbon Equivalent Mass

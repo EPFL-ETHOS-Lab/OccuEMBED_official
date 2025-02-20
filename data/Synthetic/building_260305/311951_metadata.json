@@ -1,0 +1,205 @@
+{
+  "Location": {
+    "Climate zone": "5A",
+    "County": "MI, Genesee County"
+  },
+  "Geometry": {
+    "Building type": "SmallOffice",
+    "Stories": 1.0,
+    "Space types": [
+      "WholeBuilding"
+    ],
+    "Total thermal zones count": 9,
+    "Total floor area": "279.0m\u00b2",
+    "Conditioned percentage of floor area": "100.0%",
+    "Office thermal zone count": "9/9",
+    "Office percentage of total floor area": "100.0%"
+  },
+  "Vintage": {
+    "Construction": "Pre-1980",
+    "Roof last replacement": "Pre-1980",
+    "Walls last replacement": "Pre-1980",
+    "Windows last replacement": "Pre-1980",
+    "Interior lighting last replacement": "90.1-2019",
+    "Exterior lighting last replacement": "1980-2004",
+    "Interior equipment last replacement": "90.1-2004",
+    "HVAC last replacement": "90.1-2007",
+    "Service water heating last replacement": "1980-2004"
+  },
+  "HVAC": {
+    "System type": "PSZ-AC with baseboard electric",
+    "Heating fuel": "Electricity",
+    "Service hot water fuel": "Electricity",
+    "Average cooling COP": 4.2,
+    "Average gas coil efficiency": "0.0%"
+  },
+  "Occupancy": {
+    "Maximum occupancy": "15.0 people",
+    "Office occupants percentage of maximum occupancy": "100.0%"
+  },
+  "Schedules": {
+    "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980": {
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted"
+    }
+  },
+  "Spaces": [
+    {
+      "name": "Office WholeBuilding - Sm Office B end_b - Story Ground",
+      "floor_area": 34.521268003207126,
+      "volume": 105.22082487377533,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office B end_b - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office A end_b - Story Ground",
+      "floor_area": 20.90318400000001,
+      "volume": 63.712904832000035,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office A end_b - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office C end_a - Story Ground",
+      "floor_area": 20.903184,
+      "volume": 63.712904832,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office C end_a - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office B  - Story Ground",
+      "floor_area": 57.01131198717144,
+      "volume": 173.77047893689854,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office B  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office A  - Story Ground",
+      "floor_area": 34.52126800320708,
+      "volume": 105.22082487377519,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office A  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office C end_b - Story Ground",
+      "floor_area": 20.903184000000024,
+      "volume": 63.71290483200008,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office C end_b - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office C  - Story Ground",
+      "floor_area": 34.52126800320711,
+      "volume": 105.22082487377529,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office C  - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office B end_a - Story Ground",
+      "floor_area": 34.52126800320708,
+      "volume": 105.22082487377519,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office B end_a - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    },
+    {
+      "name": "Office WholeBuilding - Sm Office A end_a - Story Ground",
+      "floor_area": 20.903183999999985,
+      "volume": 63.71290483199996,
+      "space_type": "Office WholeBuilding - Sm Office - ComStock DOE Ref Pre-1980",
+      "thermal_zone": "Zone Office WholeBuilding - Sm Office A end_a - Story Ground",
+      "building_story": "Story Ground",
+      "people_per_area": 0.053819552063941956,
+      "people_count": null,
+      "occupancy_schedule": "Small Office Bldg Occ",
+      "lighting_power_per_area": 7.2333478927612305,
+      "lighting_schedule": "Office BLDG_LIGHT_EndUseData BPR Adjusted",
+      "equipment_power_per_area": 6.78126335144043,
+      "equipment_schedule": "Office BLDG_EQUIP_EndUseData BPR Adjusted",
+      "space_category": "office"
+    }
+  ],
+  "occupant-driven_systems": {
+    "installed_capacity": {
+      "total_lighting_capacity_kW": 2.02,
+      "total_equipment_capacity_kW": 1.89
+    },
+    "lighting_schedules": [
+      "Office BLDG_LIGHT_EndUseData BPR Adjusted"
+    ],
+    "equipment_schedules": [
+      "Office BLDG_EQUIP_EndUseData BPR Adjusted"
+    ]
+  }
+}
